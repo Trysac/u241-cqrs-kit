@@ -6,8 +6,10 @@ Typed command, query and event buses for Python.
 
 ## Installation
 
+Not published to PyPI yet. Install it from GitHub:
+
 ```bash
-pip install trysac-cqrs-kit
+pip install "git+https://github.com/Trysac/u241-cqrs-kit"
 ```
 
 ## Quick start
